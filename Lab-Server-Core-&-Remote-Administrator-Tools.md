@@ -1,0 +1,1 @@
+I got stuck on logging in as alice and bob other than that fallowing every step in the instructions doc works.
